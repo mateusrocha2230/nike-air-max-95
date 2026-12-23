@@ -195,6 +195,13 @@ dialog::backdrop { background: rgb(35 34 32 / .45); }
 .quick .btn { width: 100%; }
 .toast { position: fixed; left: 50%; bottom: 28px; translate: -50% 0; background: var(--ink); color: #fff; font-weight: 600; padding: 13px 22px; border-radius: 14px; opacity: 0; pointer-events: none; z-index: 40; white-space: nowrap; }
 
+/* ---------- notebooks e janelas estreitas ---------- */
+@media (max-width: 1240px) {
+  .nav button { font-size: 11px; padding: 0 4px; }
+  .card .txt { font-size: max(8.5px, calc(8 * var(--u))); letter-spacing: .03em; gap: calc(2 * var(--u)); }
+  .stars svg { min-width: 8px; }
+}
+
 /* ---------- telas em pé / celular ---------- */
 @media (max-width: 860px), (max-aspect-ratio: 1/1) {
   :root { --gap: 10px; --u: calc((100vw - 2 * var(--gap)) / 400); }
@@ -209,6 +216,7 @@ dialog::backdrop { background: rgb(35 34 32 / .45); }
   .dots.right { top: 100px; right: -6px; }
   .stage { width: 100%; height: auto; min-height: calc(100svh - 2 * var(--gap) - 64px); display: flex; flex-direction: column; }
   .stage > * { position: relative; left: auto; top: auto; right: auto; }
+  .card .txt { font-size: calc(8 * var(--u)); letter-spacing: .07em; }
   .just { font-size: calc(62 * var(--u)); line-height: 1.04; padding: 26px 22px 0; z-index: 1; pointer-events: none; }
   .stage > .word { position: absolute; left: 4%; width: 92%; top: calc(292 * var(--u)); }
   .stage > .ghost-swoosh { position: absolute; left: auto; right: -30px; top: auto; bottom: 90px; }
