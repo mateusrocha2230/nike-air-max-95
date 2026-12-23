@@ -15,7 +15,7 @@ const load = (src: string) => new Promise<HTMLImageElement>((ok, fail) => {
 let shoe: HTMLImageElement
 let zones: HTMLImageElement
 export async function loadShoe() {
-  [shoe, zones] = await Promise.all([load('/img/shoe.webp'), load('/img/zones.png')])
+  [shoe, zones] = await Promise.all([load(import.meta.env.BASE_URL + 'img/shoe.webp'), load(import.meta.env.BASE_URL + 'img/zones.png')])
 }
 export const zoneImage = () => zones
 

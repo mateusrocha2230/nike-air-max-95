@@ -82,7 +82,7 @@ function toFloat(g: BufferGeometry) {
 
 /** Um único renderer WebGL para a página: cada Host visível é desenhado e copiado para o seu canvas 2D. */
 export async function startStage(hosts: Host[]) {
-  const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('/img/air-max-95.glb')
+  const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(import.meta.env.BASE_URL + 'img/air-max-95.glb')
   const renderer = new WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'high-performance' })
   renderer.setPixelRatio(1)
   renderer.setScissorTest(true)

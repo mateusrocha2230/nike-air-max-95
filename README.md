@@ -4,6 +4,8 @@ Site conceito do Air Max 95: tênis em 3D que gira 360°, seção sobre o corpo 
 
 Feito com Vite, TypeScript, Three.js, GSAP e Lenis.
 
+No ar: https://mateusrocha2230.github.io/nike-air-max-95/ (publicado a cada envio para `main`)
+
 ## Rodar
 
 ```
